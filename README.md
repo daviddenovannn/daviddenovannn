@@ -13,7 +13,7 @@ I'm a full-stack developer from Indonesia 🇮🇩 who enjoys building reliable,
 - 🗄️ Built automated database backups running for **19 client companies** (11 in 2025, 8 in 2026)
 - 🔐 Security by design: 2FA, scoped access, append-only audit trail with hash chain
 - 🧪 Every pull request runs Pest, PHPStan and Vitest on GitHub Actions
-- 💬 Ask me about Laravel, Vue or MQTT on [LinkedIn](https://www.linkedin.com/in/david-denovan-ms-30a184202/)
+- 💬 Ask me about anything [here](https://www.linkedin.com/in/david-denovan-ms-30a184202/)
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=php,laravel,vue,ts,js,tailwind,mysql,nodejs,git,githubactions&perline=10" alt="Tech stack" />
@@ -29,22 +29,39 @@ I'm a full-stack developer from Indonesia 🇮🇩 who enjoys building reliable,
 </p>
 -->
 
-**Top Repositories**
+**🚧 Currently building**
 
-<p align="left">
-  <a href="https://github.com/Metaversitas/Metaversitas-2.0">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Metaversitas&repo=Metaversitas-2.0&theme=tokyonight&hide_border=true" alt="Metaversitas-2.0" />
-  </a>
-  <a href="https://github.com/C-Ditech/.github">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=C-Ditech&repo=.github&theme=tokyonight&hide_border=true" alt="C-Ditech .github" />
-  </a>
-</p>
+| Project | What you'll be able to do | Status |
+| --- | --- | --- |
+| 🧊 **IoT Playground** | Play with a virtual fridge: drag the temperature, open the door, cut the power, and watch the alarm fire in realtime | ![planned](https://img.shields.io/badge/status-planned-8B7CF6?style=flat-square) |
+| 🌦️ **Indonesia Weather Map** | Click any city on the map to see its weather, humidity and air quality over the last 24 hours | ![planned](https://img.shields.io/badge/status-planned-8B7CF6?style=flat-square) |
 
 <!--
-  Ganti kartu di atas dengan proyek portofolio kamu nanti, contoh:
-  <a href="https://github.com/daviddenovannn/NAMA-REPO">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=daviddenovannn&repo=NAMA-REPO&theme=tokyonight&hide_border=true" alt="NAMA-REPO" />
-  </a>
+  Kalau proyek sudah jadi, ganti baris di tabel atas jadi status "live",
+  lalu buka komentar ini supaya GIF + tombol demo tampil.
+
+  Status live:
+  ![live](https://img.shields.io/badge/status-live-3FB950?style=flat-square)
+
+  IoT Playground:
+  <p align="center">
+    <a href="https://daviddenovannn.github.io/iot-playground/">
+      <img src="https://raw.githubusercontent.com/daviddenovannn/iot-playground/main/docs/demo.gif" width="640" alt="IoT Playground demo" />
+    </a>
+    <br/>
+    <a href="https://daviddenovannn.github.io/iot-playground/"><img src="https://img.shields.io/badge/Live%20demo-Play%20now-F7577C?style=for-the-badge" alt="Live demo" /></a>
+    <a href="https://github.com/daviddenovannn/iot-playground"><img src="https://img.shields.io/badge/Source-GitHub-24292F?style=for-the-badge&logo=github" alt="Source" /></a>
+  </p>
+
+  Indonesia Weather Map:
+  <p align="center">
+    <a href="https://daviddenovannn.github.io/indonesia-weather-map/">
+      <img src="https://raw.githubusercontent.com/daviddenovannn/indonesia-weather-map/main/docs/demo.gif" width="640" alt="Weather map demo" />
+    </a>
+    <br/>
+    <a href="https://daviddenovannn.github.io/indonesia-weather-map/"><img src="https://img.shields.io/badge/Live%20demo-Open%20map-8B7CF6?style=for-the-badge" alt="Live demo" /></a>
+    <a href="https://github.com/daviddenovannn/indonesia-weather-map"><img src="https://img.shields.io/badge/Source-GitHub-24292F?style=for-the-badge&logo=github" alt="Source" /></a>
+  </p>
 -->
 
 <p align="right">
